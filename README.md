@@ -5,7 +5,6 @@ Permette di esplorare brani, cercare artisti, ascoltare le anteprime, salvare i 
 
 > Week Project **W11-D5 – "Spotify in Redux"** del corso **Epicode AI Full-Stack Developer**.
 
-Aggiungi qui i tuoi screenshot, ad esempio:
 ![Home](./src/assets/img/home.png)
 ![Preferiti](./src/assets/img/preferiti.png)
 ![Artista](./src/assets/img/artista.png)
